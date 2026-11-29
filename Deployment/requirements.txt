@@ -6,3 +6,4 @@ scikit-learn
 joblib
 matplotlib
 seaborn
+scikit-learn==1.7.2
